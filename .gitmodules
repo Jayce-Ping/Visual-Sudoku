@@ -1,0 +1,6 @@
+[submodule "DiffSynth-Studio"]
+	path = DiffSynth-Studio
+	url = https://github.com/modelscope/DiffSynth-Studio.git
+[submodule "Flow-Factory"]
+	path = Flow-Factory
+	url = https://github.com/X-GenGroup/Flow-Factory.git
