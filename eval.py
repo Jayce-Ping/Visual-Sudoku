@@ -695,7 +695,7 @@ def main():
     parser.add_argument("--videos-dir", required=True, help="Directory with solution videos")
     parser.add_argument("--images-dir", default=None, help="Directory with puzzle images (optional, uses video first frame if not provided)")
     parser.add_argument("-o", "--output", default=None, help="Output JSON path")
-    parser.add_argument("--ocr-backend", default="paddle", choices=["paddle", "got", "vllm"])
+    parser.add_argument("--ocr-backend", default="got", choices=["paddle", "got", "vllm"])
     parser.add_argument("--device", default=None, help="Device (e.g., cuda:0)")
     parser.add_argument("--vllm-model", default="Qwen/Qwen2.5-VL-7B-Instruct", help="vLLM model path")
     parser.add_argument("--vllm-tp-size", type=int, default=1, help="vLLM tensor parallel size")
